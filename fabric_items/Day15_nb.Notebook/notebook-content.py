@@ -26,3 +26,4 @@
 
 # Day 17 - Testing Git integration.
 # Modified inside Microsoft Fabric.
+# testing external change outside fabric
